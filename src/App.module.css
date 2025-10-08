@@ -1,0 +1,119 @@
+.App {
+  position: relative;
+}
+
+.deleteAllButton {
+  align-self: left;
+  position: fixed;
+  margin-top: 1%;
+  margin-left: 1%;
+  padding: 10px 15px;
+  background: #c5bebe;
+  border: 1px solid #ccc;
+  font-size: large;
+  /*   border-radius: 5px;
+  cursor: pointer; */
+}
+
+.addTaskForm {
+  width: 100%;
+  margin: auto;
+  display: flex;
+  gap: 3px;
+}
+.toDoContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 35vw;
+  margin: auto; /* центр по горизонтали */
+}
+.input {
+  flex: 1;
+  font-size: 20px;
+  padding: 7px 10px;
+  line-height: 1.4;
+}
+
+.checkbox {
+  transform: scale(1.5);
+  margin-right: 3%;
+  appearance: none;
+  border: 1px solid grey;
+  width: 10px;
+  height: 10px;
+  border-radius: 1px;
+}
+
+.checkbox:hover {
+  border-color: plum; /* подсветка при наведении */
+  cursor: pointer;
+}
+
+.checkbox:checked::after {
+  content: '✔';
+
+  color: green;
+  font-size: 18px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); /* центрируем */
+}
+
+.taskValue {
+  display: flex;
+  flex: 1;
+}
+
+.tasks {
+  margin: 9% auto 0;
+  padding: 0;
+  text-align: left;
+  list-style-type: none;
+  width: 100%;
+}
+
+.tasks li {
+  font-size: 1em;
+  border-bottom: 1px solid #ccc;
+  padding: 8px 0;
+}
+
+.taskEditor {
+  padding-left: 100px;
+  height: 10px;
+  flex: 1;
+  border: none;
+  padding: 8px 0;
+  font-size: 1em;
+}
+
+.emptyList {
+  text-align: center;
+  font-size: 1.5rem; /* или 20px */
+  color: gray;
+  height: 10vw;
+}
+
+.taskButtons {
+  display: flex;
+  gap: 4px;
+}
+
+.tools {
+  display: flex;
+  margin-top: 2%;
+  width: 100%;
+  gap: 8px;
+}
+
+.tools_search__input {
+  width: 100%;
+}
+
+.tools_search {
+  display: flex;
+  flex: 1;
+  width: 100%;
+}

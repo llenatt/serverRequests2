@@ -1,0 +1,16 @@
+.tools {
+  display: flex;
+  margin-top: 2%;
+  width: 100%;
+  gap: 8px;
+}
+
+.tools_search__input {
+  width: 100%;
+}
+
+.tools_search {
+  display: flex;
+  flex: 1;
+  width: 100%;
+}
